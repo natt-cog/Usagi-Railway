@@ -1,0 +1,31 @@
+<%@ page pageEncoding="UTF-8" %>
+<script>
+(function () {
+    var KEY = 'urms.theme', body = document.body;
+    function stored() { try { return window.localStorage.getItem(KEY); } catch (e) { return null; } }
+    function prefersDark() { return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches); }
+    function apply(dark) {
+        body.className = body.className.replace(/(^|\s)dark(?=\s|$)/g, '') + (dark ? ' dark' : '');
+        var btn = document.getElementById('theme-toggle');
+        if (btn) {
+            btn.innerHTML = dark ? '&#9728; ライト' : '&#9790; ダーク';
+            btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+            btn.title = dark ? 'ライトモードに切り替え' : 'ダークモードに切り替え';
+        }
+    }
+    var s = stored();
+    apply(s ? s === 'dark' : prefersDark());
+    if (window.matchMedia) {
+        var mq = window.matchMedia('(prefers-color-scheme: dark)');
+        var onChange = function (e) { if (!stored()) { apply(e.matches); } };
+        if (mq.addEventListener) { mq.addEventListener('change', onChange); } else if (mq.addListener) { mq.addListener(onChange); }
+    }
+    document.addEventListener('DOMContentLoaded', function () { apply(/(^|\s)dark(\s|$)/.test(body.className)); });
+    document.addEventListener('click', function (e) {
+        if (!e.target || e.target.id !== 'theme-toggle') { return; }
+        var dark = !/(^|\s)dark(\s|$)/.test(body.className);
+        try { window.localStorage.setItem(KEY, dark ? 'dark' : 'light'); } catch (ex) { }
+        apply(dark);
+    });
+})();
+</script>

@@ -69,3 +69,39 @@ pre.file { background: #1b1b1b; color: #9fe39f; padding: 8px 12px; font-family: 
 .tile .big { display: block; font-size: 26px; }
 .tile.alert { border-color: #c0392b; background: #fbe9e7; }
 textarea { width: 100%; box-sizing: border-box; border: 1px solid #8ea0b3; font-size: 13px; }
+/* テーマ切替ボタン */
+.theme-toggle { margin-right: 12px; padding: 2px 10px; font-size: 12px; border: 1px solid #ffd966; background: transparent; color: #ffd966; cursor: pointer; }
+.login-tools { text-align: right; padding: 12px 16px 0; }
+/* ダークモード (body.dark) */
+body.dark { color: #d7dde3; background: #14181d; }
+body.dark a { color: #7fd1a3; }
+body.dark #header { background: #0f3320; }
+body.dark #nav { background: #1f262e; border-bottom-color: #33404c; }
+body.dark #footer { color: #8a949e; }
+body.dark h1 { border-left-color: #3fa66b; }
+body.dark h1 small, body.dark h2 small, body.dark .note { color: #9aa5b0; }
+body.dark .panel, body.dark .tile { background: #1c2229; border-color: #33404c; }
+body.dark table.grid th, body.dark table.grid td, body.dark table.kv th, body.dark table.kv td { border-color: #33404c; }
+body.dark table.grid th, body.dark table.kv th { background: #252d36; }
+body.dark table.grid tr:nth-child(even) td { background: #20272f; }
+body.dark table.grid td.empty, body.dark tr.missing td, body.dark .st-REJECTED, body.dark .hint { color: #7d8893; }
+body.dark .flash.ok { background: #16301f; border-color: #2f7a46; color: #9be0b0; }
+body.dark .flash.ng { background: #3a1a18; border-color: #a33a33; color: #ffb4ab; }
+body.dark .inline-form { border-bottom-color: #3a4652; }
+body.dark button, body.dark a.button { background: #2a333d; border-color: #4a5866; color: #d7dde3; }
+body.dark button.primary { background: #2e7d4f; border-color: #1d5e3a; color: #fff; }
+body.dark button.warn { background: #b23a2e; border-color: #8a2a21; color: #fff; }
+body.dark button.link { background: none; border: none; color: #ffd966; }
+body.dark .theme-toggle { background: transparent; border-color: #ffd966; color: #ffd966; }
+body.dark input[type=text], body.dark input[type=password], body.dark input[type=number], body.dark input[type=date], body.dark select, body.dark textarea { background: #12161b; color: #d7dde3; border-color: #4a5866; }
+body.dark fieldset { border-color: #33404c; }
+body.dark .tile.alert { background: #3a1a18; border-color: #c0392b; }
+body.dark .bk-CLOSED, body.dark .judge-N, body.dark .st-COMPLETED, body.dark .st-CLOSED, body.dark .st-RETURNED, body.dark .st-REPAIRED, body.dark .flash.ok { color: #7fd69a; }
+body.dark .bk-OPEN { color: #aab4be; }
+body.dark .st-REQUESTED, body.dark .st-OPEN, body.dark .fs-IN_DEPOT { color: #f0b04a; }
+body.dark .st-IN_PROGRESS, body.dark .st-REPAIR_REQUESTED, body.dark .st-REPAIRING, body.dark .fs-OUT_OF_SERVICE, body.dark td.over, body.dark .req, body.dark .err { color: #ff8a80; }
+body.dark pre.file { background: #0b0d10; border: 1px solid #33404c; }
+body.login.dark { background: #0b2416; }
+body.dark .login-box { background: #1c2229; border-color: #0f3320; }
+body.dark .login-box h1 small { color: #9aa5b0; }
+body.login .theme-toggle { color: #fff; border-color: #fff; }
