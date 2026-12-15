@@ -5,10 +5,13 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<meta name="color-scheme" content="light dark">
 <title>ログイン | うさぎ鉄道 電力・車両保守システム</title>
 <link rel="stylesheet" href="${ctx}/static/css/urms.css">
 </head>
 <body class="login">
+<%@ include file="common/theme-init.jspf" %>
+<div class="login-tools"><button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">&#9790; ダーク</button></div>
 <div class="login-box">
   <h1>うさぎ鉄道<br><small>電力・車両保守システム (URMS) 端末ログイン</small></h1>
   <c:if test="${param.error != null}"><div class="flash ng">ユーザIDまたはパスワードが正しくありません</div></c:if>
